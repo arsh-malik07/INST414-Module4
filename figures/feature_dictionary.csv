@@ -1,0 +1,11 @@
+feature,description
+Income,Yearly household income
+TotalMnt,Total spending across product categories (2 years)
+Recency,Days since last purchase
+NumWebPurchases,Purchases made via website
+NumCatalogPurchases,Purchases made via catalog
+NumStorePurchases,Purchases made in physical stores
+NumWebVisitsMonth,Website visits in the last month
+Parenthome,Children and teens in household
+AcceptedCmpTotal,Total accepted campaigns (AcceptedCmp1–5 + Response)
+tenure_days,Days since enrollment with the company
